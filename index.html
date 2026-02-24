@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ian Jay Silva | IT Portfolio</title>
+    <style>
+        /* CSS Variables for easy color changes */
+        :root {
+            --primary-blue: #0d6efd;
+            --dark-blue: #0a58ca;
+            --bg-gray: #f4f6f9;
+            --text-main: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            background: var(--bg-gray);
+            color: var(--text-main);
+        }
+
+        /* Header & Circle Image */
+        header {
+            background: linear-gradient(135deg, var(--primary-blue), #0046af);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .profile-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        .profile-img {
+         width: 150px;           /* Sets the size */
+         height: 150px;          /* Height must match width for a circle */
+         border-radius: 50%;     /* This creates the circular shape */
+         object-fit: cover;      /* This ensures your face isn't stretched */
+         display: block;         /* Allows for centering */
+         margin: 0 auto 15px;    /* Centers the image horizontally */
+         border: 5px solid white; /* Adds a professional border */
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+            border-color: white;
+        }
+
+        header h1 {
+            margin: 15px 0 5px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Content Layout */
+        .container {
+            max-width: 900px;
+            margin: -40px auto 40px; /* Pulls content up over the header */
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-blue);
+            border-left: 5px solid var(--primary-blue);
+            padding-left: 15px;
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        /* Skills & Projects Lists */
+        ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+
+        li {
+            background: #eef2f7;
+            padding: 10px 15px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+        }
+
+        li::before {
+            content: "▹";
+            color: var(--primary-blue);
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        /* Contact Details */
+        .contact-info p {
+            margin: 8px 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #222;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            header { padding: 40px 10px; }
+            .profile-img { width: 130px; height: 130px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="profile-container">
+            <img src="Pogi.jpg" alt="Ian Jay Silva" class="profile-img">
+        </div>
+        <h1>IAN JAY SILVA</h1>
+        <p>BS Information Technology | 3rd Year Student</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Personal Information</h2>
+            <p><strong>Course:</strong> Bachelor of Science in Information Technology</p>
+            <p><strong>Major:</strong> Web & Software Development</p>
+            <p><strong>Location:</strong> Tabagak, Madridejos, Cebu</p>
+        </section>
+
+        <section>
+            <h2>Career Objective</h2>
+            <p>
+                To leverage my technical skills in web development and software engineering to create 
+                efficient digital solutions. I am eager to contribute to a dynamic IT team while 
+                continuously learning emerging technologies.
+            </p>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <ul>
+                <li>HTML5 & CSS3</li>
+                <li>JavaScript (Basics)</li>
+                <li>Responsive Web Design</li>
+                <li>Java & Python Programming</li>
+                <li>UI/UX Design Concepts</li>
+                <li>Database Management</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Academic Projects</h2>
+            <ul>
+                <li><strong>Calculator App:</strong> Built using Vanilla JS.</li>
+                <li><strong>Coffee Shop UI:</strong> A responsive landing page.</li>
+                <li><strong>Student Resume:</strong> Personal portfolio site.</li>
+            </ul>
+        </section>
+
+        <section class="contact-info">
+            <h2>Contact Information</h2>
+            <p>📧 <strong>Email:</strong> silvaianjay4@gmail.com</p>
+            <p>📞 <strong>Phone:</strong> 09319478011</p>
+            <p>📍 <strong>Address:</strong> Tabagak Madridejos Cebu</p>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 Ian Jay Silva. Built for Academic Activity Purposes.
+    </footer>
+
+</body>
+</html>
